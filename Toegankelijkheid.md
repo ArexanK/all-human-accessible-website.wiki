@@ -1,5 +1,12 @@
-# 🖇Je past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
-# ⭐️Je realiseert een oplossing voor een opdrachtgever
-# 👾Je draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback
-# 🔎Je analyseert een vraag en volgt de aangeboden oplossingsrichting
-# ✏️Je schetst om gedachten en processen te verkennen
+# 🖇 Analyseren
+
+
+
+
+
+
+# ⭐️ Ontwerpen
+# 🛠 Bouwen
+# 🔎 Integreren
+# ✏️ Testen
+<img width="1434" alt="Screenshot 2023-01-10 at 09 46 05" src="https://user-images.githubusercontent.com/94745953/211507395-3017967f-34d9-4d82-a750-d117eaa8fad4.png">
